@@ -1,0 +1,23 @@
+FARM_SAVE_V1
+name=уауа
+hp=100
+max_hp=100
+stamina=50
+max_stamina=50
+gold=23
+attack=5
+defense=2
+day=2
+hour=8
+inventory=2 1 2 3 4 5 6 7 8 9 
+steps=40
+wood_mined=0
+stone_mined=2
+potions=2
+kills=1
+max_depth=2
+max_dealt=4
+max_taken=3
+best_floor=57.0
+total_time=620.0
+checksum=3492278975
